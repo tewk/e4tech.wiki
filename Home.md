@@ -5,7 +5,6 @@ Welcome to the e4tech wiki!
 - http://www.alice.org/
 
 #Courses
-t
 
 #Python
 - http://www.learnpython.org/
@@ -23,3 +22,4 @@ t
 - http://htdp.org/
 - http://www.ccs.neu.edu/home/matthias/HtDP2e/
 - https://cs.brown.edu/~sk/Publications/Books/ProgLangs/
+- 
