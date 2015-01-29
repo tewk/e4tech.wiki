@@ -16,6 +16,7 @@ Welcome to the e4tech wiki!
 #C
 - https://cs50.harvard.edu/
 - https://www.edx.org/course/introduction-computer-science-harvardx-cs50x
+- https://web.stanford.edu/class/cs101/
 
 #Geeky Lisp stuff
 - http://www.bootstrapworld.org/
