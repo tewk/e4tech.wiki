@@ -9,7 +9,7 @@ Welcome to the e4tech wiki!
 - http://www.learnpython.org/
 - https://www.coursera.org/course/programming1
 #Javascript
-- http://khan.org
+- http://www.khanacademy.org/computing/computer-programming
 
 
 
