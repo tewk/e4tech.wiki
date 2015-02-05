@@ -1,4 +1,6 @@
 Welcome to the e4tech wiki!
+Google Group e4tech - https://groups.google.com/forum/#!forum/e4tech
+
 #GettingStarted
 - http://code.org
 - http://scratch.mit.edu/
